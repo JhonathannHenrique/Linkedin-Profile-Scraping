@@ -1,1 +1,7 @@
 .env
+
+# Gerados ao executar (dados pessoais coletados)
+linkedin_profiles/
+temp_results/
+screenshots/
+__pycache__/
